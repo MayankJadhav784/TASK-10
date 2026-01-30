@@ -1,0 +1,37 @@
+ EDA Findings – Student Performance Dataset
+
+ 1. Dataset Overview
+- Rows: 145
+- Columns: 33
+- Contains both categorical (e.g., Sex, Scholarship type, Attendance) and numerical variables (e.g., Weekly study hours, GPA).
+
+ 2. Missing Values
+- No significant missing values detected across columns.
+- Dataset is relatively clean and complete.
+
+3. Distribution Analysis
+- Weekly Study Hours: Most students study between 1–3 hours weekly, with a few extreme values.
+- GPA (last semester): Distribution is skewed toward higher values (many students scoring 7–9).
+- Histograms show clustering around typical study patterns, while boxplots reveal potential outliers.
+
+4. Outlier Detection (IQR Method)
+- Applied IQR method on Weekly Study Hours.
+- Outliers detected at both lower and higher ends (students reporting unusually low or high study hours).
+- Outlier flag column created for identification.
+
+5. Outlier Handling
+- Decision: Removed flagged outliers to maintain dataset integrity.
+- Reason: Extreme study hours likely represent data entry anomalies or rare cases not useful for general analysis.
+
+ 6. Correlation Insights
+- Weekly Study Hours vs GPA: Positive correlation — more study hours generally linked to higher GPA.
+- Attendance vs GPA: Strong positive correlation — consistent attendance improves performance.
+- Parental Education vs GPA: Moderate correlation — higher parental education levels slightly associated with better student outcomes.
+- No evidence of multicollinearity; correlations are meaningful but not redundant.
+
+7. Final Dataset
+- Cleaned dataset exported as `cleaned_dataset.csv`.
+- Outliers removed, dataset ready for further modeling or visualization.
+
+
+
